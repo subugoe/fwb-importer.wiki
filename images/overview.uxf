@@ -30,7 +30,7 @@ fg=blue</panel_attributes>
     <id>UMLGeneric</id>
     <coordinates>
       <x>60</x>
-      <y>180</y>
+      <y>190</y>
       <w>200</w>
       <h>60</h>
     </coordinates>
@@ -57,22 +57,22 @@ fg=red</panel_attributes>
       <x>150</x>
       <y>130</y>
       <w>60</w>
-      <h>70</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 uses</panel_attributes>
-    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>150</x>
-      <y>230</y>
+      <y>240</y>
       <w>140</w>
-      <h>90</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 uses definitions</panel_attributes>
-    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
