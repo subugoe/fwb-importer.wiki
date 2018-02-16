@@ -3,9 +3,8 @@
 [[Overview]]
 
 Components
+* [[Solr importer]]
 
-  [[Solr importer]]
+* [[FWB plugin]]
 
-  [[FWB plugin]]
-
-  [[Solr config]]
+* [[Solr config]]
