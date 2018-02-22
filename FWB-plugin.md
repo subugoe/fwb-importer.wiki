@@ -1,0 +1,1 @@
+[[images/fwb-plugin.png]]
