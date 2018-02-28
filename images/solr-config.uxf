@@ -4,7 +4,7 @@
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>50</x>
+      <x>0</x>
       <y>10</y>
       <w>600</w>
       <h>350</h>
@@ -15,21 +15,9 @@ fg=red</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <id>UMLGeneric</id>
-    <coordinates>
-      <x>1040</x>
-      <y>370</y>
-      <w>200</w>
-      <h>60</h>
-    </coordinates>
-    <panel_attributes>symbol=component
-Component</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
     <id>UMLPackage</id>
     <coordinates>
-      <x>80</x>
+      <x>30</x>
       <y>90</y>
       <w>240</w>
       <h>240</h>
@@ -40,7 +28,7 @@ Component</panel_attributes>
   <element>
     <id>UMLPackage</id>
     <coordinates>
-      <x>390</x>
+      <x>340</x>
       <y>90</y>
       <w>230</w>
       <h>240</h>
@@ -51,7 +39,7 @@ Component</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>100</x>
+      <x>50</x>
       <y>130</y>
       <w>160</w>
       <h>50</h>
@@ -63,7 +51,7 @@ schema.xml</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>100</x>
+      <x>50</x>
       <y>190</y>
       <w>160</w>
       <h>50</h>
@@ -75,7 +63,7 @@ solrconfig.xml</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>90</x>
+      <x>40</x>
       <y>250</y>
       <w>200</w>
       <h>60</h>
@@ -88,7 +76,7 @@ modifications</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>250</x>
+      <x>200</x>
       <y>130</y>
       <w>160</w>
       <h>40</h>
@@ -100,7 +88,7 @@ reuses</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>280</x>
+      <x>230</x>
       <y>250</y>
       <w>130</w>
       <h>40</h>
@@ -112,7 +100,7 @@ reuses</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>250</x>
+      <x>200</x>
       <y>190</y>
       <w>160</w>
       <h>40</h>
@@ -124,7 +112,7 @@ reuses</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>150</x>
+      <x>100</x>
       <y>50</y>
       <w>320</w>
       <h>60</h>
