@@ -1,0 +1,1 @@
+[[images/solr-config.png]]
